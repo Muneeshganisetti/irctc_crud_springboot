@@ -55,4 +55,7 @@ public class Irctc_userController {
 
        }
     }
+    @GetMapping("/kanna")
+    public ResponseEntity<?> api(){
+    
 }
