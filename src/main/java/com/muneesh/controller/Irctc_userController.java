@@ -55,7 +55,7 @@ public class Irctc_userController {
 
        }
     }
-    @GetMapping("/kanna")
+    @GetMapping("/kannaganisetti")
     public ResponseEntity<?> api(){
     
 }
