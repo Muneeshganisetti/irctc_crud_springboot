@@ -1,5 +1,6 @@
 package com.muneesh.service;
 
+import com.fasterxml.jackson.databind.deser.std.StringArrayDeserializer;
 import com.muneesh.Repository.TrainRepository;
  import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -84,5 +85,11 @@ public class Train_Service {
         else{
             throw new RuntimeException("Train Not Found");
         }
+    }
+
+    public List<Trains>  deleteAll(){
+        List<Trains> trains = repository.findAll();
+        repository.deleteAll();
+        return trains;
     }
 }
