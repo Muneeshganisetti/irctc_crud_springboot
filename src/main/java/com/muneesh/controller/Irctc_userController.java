@@ -46,7 +46,7 @@ public class Irctc_userController {
     }
     @GetMapping("/external")
     public ResponseEntity<?> callExternalApi(){
-       String api = service.callingExternalApi();       log.info("ENTRY POINY");
+       String api = service.callingExternalApi();      
        if(api != null){
            return ResponseEntity.ok(api);
        }
