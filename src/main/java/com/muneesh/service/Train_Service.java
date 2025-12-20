@@ -83,7 +83,7 @@ public class Train_Service {
             return t;
         }
         else{
-            throw new RuntimeException("Train Not Found");
+            throw new RuntimeException("Train Not Found" + id);
         }
     }
 
