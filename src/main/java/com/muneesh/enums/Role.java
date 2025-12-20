@@ -1,5 +1,5 @@
 package com.muneesh.enums;
 
 public enum Role {
-    USER,ADMIN
+    USER,ADMIN,TC,LOCOPILOT,ENGINEER
 }
