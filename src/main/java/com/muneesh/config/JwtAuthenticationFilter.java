@@ -57,7 +57,7 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
             if (userid != null && SecurityContextHolder.getContext().getAuthentication() == null) {
                 Irctc_users user = service.getByUserid(userid);
 
-                if (user != null && jwt.validatetoken(token, userid)) {
+                if (user != null && jwt.validateToken(token)) {
                     String role = jwt.extractRole(token);
 
                     UserDetails details = User.withUsername(user.getUserid())

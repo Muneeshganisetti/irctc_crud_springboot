@@ -27,7 +27,7 @@ private static final String SECRET = "MySuperSecretKeyMySuperSecretKey"; // 32+ 
                 .signWith(key).compact();
     }
 
-    public static boolean validatetoken(String token, String userid) {
+    public static boolean validateToken(String token) {
         try {
             Jwts.parserBuilder()
                     .setSigningKey(key).

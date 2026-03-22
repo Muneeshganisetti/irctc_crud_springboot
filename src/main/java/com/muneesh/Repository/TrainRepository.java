@@ -1,6 +1,7 @@
 package com.muneesh.Repository;
 
 import com.muneesh.entity.Trains;
+import org.apache.el.stream.Optional;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
@@ -13,5 +14,7 @@ public interface TrainRepository extends JpaRepository<Trains,Long> {
             "WHERE t.sourceStation.code = :source " +
             "AND t.destinationStation.code = :destination")
     List<Trains>searchBySourceAndDestination(@Param("source")String sourceStation,  @Param("destination") String destinationStation);
+
+
 
 }

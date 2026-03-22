@@ -1,22 +1,19 @@
 package com.muneesh.service;
 
-import com.fasterxml.jackson.databind.deser.std.StringArrayDeserializer;
+import com.muneesh.Repository.IrctcUserRepository;
 import com.muneesh.config.Jwt;
 import com.muneesh.dto.Irctc_loginRequest;
 import com.muneesh.dto.Irctc_userRequest;
-
-import java.util.Optional;
-
 import com.muneesh.dto.LoginResponse;
+import com.muneesh.entity.Irctc_users;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
- import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
-import com.muneesh.Repository.IrctcUserRepository;
-import com.muneesh.entity.Irctc_users;
 import org.springframework.web.client.RestTemplate;
 
 import java.time.LocalDateTime;
+import java.util.Optional;
 
 
 @Service

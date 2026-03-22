@@ -14,4 +14,6 @@ public class Stations {
     private long id;
     private String name;
     private String code;
+    private String city;
+    private String state;
 }

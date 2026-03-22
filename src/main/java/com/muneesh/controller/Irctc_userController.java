@@ -22,6 +22,7 @@ public class Irctc_userController {
 
     @PostMapping("/signup")
     public ResponseEntity<?> registerUser(@Valid @RequestBody Irctc_userRequest request) {
+
         String response = service.registeruser(request);
         if (response.equals("user id already exists")) {
             return ResponseEntity.status(400).body("User ID already exists. Please choose a different User ID.");
@@ -46,7 +47,8 @@ public class Irctc_userController {
     }
     @GetMapping("/external")
     public ResponseEntity<?> callExternalApi(){
-       String api = service.callingExternalApi();       log.info("ENTRY POINY");
+       String api = service.callingExternalApi();
+       log.info("ENTRY POINT");
        if(api != null){
            return ResponseEntity.ok(api);
        }
