@@ -83,7 +83,7 @@ public class Train_Service {
             return t;
         }
         else{
-            throw new RuntimeException("Train Not Found" + id);
+            throw new RuntimeException("Train Not Found");
         }
     }
 
@@ -92,5 +92,4 @@ public class Train_Service {
         repository.deleteAll();
         return trains;
     }
-
 }
